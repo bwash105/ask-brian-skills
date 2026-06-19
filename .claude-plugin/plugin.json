@@ -1,0 +1,16 @@
+{
+  "name": "brianlewashington-skills",
+  "skills": [
+    "./skills/router/ask-brian",
+    "./skills/token-economy/context-hygiene",
+    "./skills/token-economy/token-budget-audit",
+    "./skills/token-economy/compress-and-continue",
+    "./skills/project-onboarding/project-kickoff",
+    "./skills/project-onboarding/claude-md-mastery",
+    "./skills/workflow/feature-dev-flow",
+    "./skills/workflow/bug-triage",
+    "./skills/workflow/pr-handoff",
+    "./skills/meta/skill-forge",
+    "./skills/meta/writing-great-skills"
+  ]
+}
