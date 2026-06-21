@@ -4,7 +4,7 @@ Skills for getting the most out of Claude Code — built from real project exper
 
 **Install:**
 ```bash
-npx skills@latest add brianlewashington/ask-brian-skills
+npx skills@latest add bwash105/ask-brian-skills
 ```
 
 ---
@@ -73,10 +73,10 @@ Skills install per-project or globally:
 ```bash
 # Per-project (recommended)
 cd your-project
-npx skills@latest add brianlewashington/ask-brian-skills
+npx skills@latest add bwash105/ask-brian-skills
 
 # Global
-npx skills@latest add --global brianlewashington/ask-brian-skills
+npx skills@latest add --global bwash105/ask-brian-skills
 ```
 
 ---
