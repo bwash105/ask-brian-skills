@@ -29,15 +29,15 @@ One sentence. What are we building or fixing right now?
 
 **Decisions made**
 Bulleted. One line each. Include the reason.
-- Chose X over Y — reason was [Z]
-- Rejected approach A — caused [problem]
+- Chose X over Y: reason was [Z]
+- Rejected approach A: caused [problem]
 - Set constraint: [thing] must stay [way] because [reason]
 
 **Files modified**
 List only files that were actually changed in this session.
 ```
-path/to/file.ts — [what changed, 1 line]
-path/to/other.ts — [what changed, 1 line]
+path/to/file.ts: [what changed, 1 line]
+path/to/other.ts: [what changed, 1 line]
 ```
 
 **Current state**
@@ -51,12 +51,12 @@ Exactly what to do next. Not vague. Specific.
 
 **Open questions**
 Things that came up but weren't resolved. Don't lose these.
-- "[Question or decision] — not yet decided"
+- "[Question or decision]: not yet decided"
 
 **Context to reload in new session**
 Files or docs that should be re-read at session start:
-- `path/to/relevant/file.ts` — [why it matters]
-- `CLAUDE.md` — always
+- `path/to/relevant/file.ts`: [why it matters]
+- `CLAUDE.md`: always
 
 ---
 
@@ -89,7 +89,7 @@ OPEN QUESTIONS:
 - [question]
 
 RELOAD THESE FILES FIRST:
-- [file] — [why]
+- [file]: [why]
 ---END HANDOFF---
 ```
 

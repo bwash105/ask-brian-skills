@@ -5,7 +5,7 @@ description: "Reference guide for writing high-quality Claude Code skills. Use w
 
 # Writing Great Skills
 
-Reference material. Not interactive — read and apply.
+Reference material. Not interactive: read and apply.
 
 Skills are instruction documents. Claude reads them when invoked. That's it. Everything that follows flows from that fact.
 
@@ -50,26 +50,26 @@ The first sentence sets the frame. Make it behavioral.
 
 ---
 
-## Rigid vs Flexible — declare it upfront
+## Rigid vs Flexible: declare it upfront
 
 State which one your skill is. Don't make Claude guess.
 
-**RIGID** — steps must happen in order, every time.
+**RIGID**: steps must happen in order, every time.
 
 ```markdown
 ## Type
-RIGID — sequence matters. Follow these steps exactly.
+RIGID: sequence matters. Follow these steps exactly.
 
 1. [Step one]
 2. [Step two]
-3. [Step three — only after step two completes]
+3. [Step three: only after step two completes]
 ```
 
-**FLEXIBLE** — principles to apply with judgment.
+**FLEXIBLE**: principles to apply with judgment.
 
 ```markdown
 ## Type
-FLEXIBLE — adapt to context. These are guides, not rails.
+FLEXIBLE: adapt to context. These are guides, not rails.
 ```
 
 Ambiguous = bad skill. Ambiguous gets inconsistent behavior.
@@ -106,16 +106,16 @@ Define a small vocabulary at the top of your skill. Use it consistently.
 Example from an audit skill:
 ```markdown
 ## Vocabulary
-AUDIT: — analyzing existing state, not changing it
-FIX: — applying a specific change
-WARN: — flagging a problem without fixing it
-SKIP: — explicitly not addressing something and why
+AUDIT:: analyzing existing state, not changing it
+FIX:: applying a specific change
+WARN:: flagging a problem without fixing it
+SKIP:: explicitly not addressing something and why
 ```
 
 Then use it in output:
 > "AUDIT: CLAUDE.md has no Commands section."
 > "FIX: Added test/build/lint commands."
-> "WARN: Conventions section has generic rules — flag for cleanup."
+> "WARN: Conventions section has generic rules; flag for cleanup."
 
 This pattern makes output consistent, scannable, and easy to act on.
 
@@ -200,7 +200,7 @@ Fix: Make rules observable. "Always run the test suite before marking done" is o
 
 **Missing "never do" section**
 The skill says what to do but not what to avoid. Claude fills the gap with defaults.
-Fix: Add explicit constraints. Assume Claude will do the most natural thing — if that's wrong for this skill, say so.
+Fix: Add explicit constraints. Assume Claude will do the most natural thing; if that's wrong for this skill, say so.
 
 ---
 
@@ -212,4 +212,4 @@ Fix: Add explicit constraints. Assume Claude will do the most natural thing — 
 - Claude doesn't ask clarifying questions the skill should answer
 - The "never do" rules visibly hold
 
-If none of these are true after a few sessions, the skill needs revision. Skills aren't set-and-forget — they need maintenance as your workflow evolves.
+If none of these are true after a few sessions, the skill needs revision. Skills aren't set-and-forget: they need maintenance as your workflow evolves.

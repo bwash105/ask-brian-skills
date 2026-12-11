@@ -16,11 +16,11 @@ Deliver exactly this, in this order:
 ### 1. Top 3 token consumers
 
 Identify the heaviest items in current context. Name them specifically:
-- "Full read of `server.ts` (estimated ~600 tokens) — only 3 lines are relevant"
-- "Stack trace from message 8 — resolved, never referenced again"
-- "That back-and-forth clarification loop on the auth approach — 400 tokens, conclusion was 1 sentence"
+- "Full read of `server.ts` (estimated ~600 tokens): only 3 lines are relevant"
+- "Stack trace from message 8: resolved, never referenced again"
+- "That back-and-forth clarification loop on the auth approach; 400 tokens, conclusion was 1 sentence"
 
-Rough token estimates are fine. Order matters — biggest first.
+Rough token estimates are fine. Order matters; biggest first.
 
 ---
 
@@ -43,10 +43,10 @@ Tag each waste item with its type:
 Order by estimated token savings, descending. Each action is one line:
 
 ```
-1. DROP: Stack trace from msg 8 — ~200 tokens, issue resolved
-2. EXCERPT: Replace full `config.ts` read with lines 45-67 — saves ~400 tokens
-3. SUMMARIZE: Collapse auth discussion to 2-sentence decision log — saves ~300 tokens
-4. CLAUDE.md: Move project structure overview there — frees ~150 tokens every session
+1. DROP: Stack trace from msg 8: ~200 tokens, issue resolved
+2. EXCERPT: Replace full `config.ts` read with lines 45-67; saves ~400 tokens
+3. SUMMARIZE: Collapse auth discussion to 2-sentence decision log; saves ~300 tokens
+4. CLAUDE.md: Move project structure overview there; frees ~150 tokens every session
 ```
 
 ---
@@ -55,13 +55,13 @@ Order by estimated token savings, descending. Each action is one line:
 
 Rate current context efficiency: **A / B / C / D / F**
 
-- **A** — Lean. Almost nothing wasted. Only active, load-bearing content.
-- **B** — Good. Minor bloat, no critical waste.
-- **C** — Acceptable. Some stale content, could trim 20-30%.
-- **D** — Sloppy. Significant waste. Repeated reads, unresolved duplication, stale noise.
-- **F** — Crisis. Context is majority junk. Cut or start fresh.
+- **A**: Lean. Almost nothing wasted. Only active, load-bearing content.
+- **B**: Good. Minor bloat, no critical waste.
+- **C**: Acceptable. Some stale content, could trim 20-30%.
+- **D**: Sloppy. Significant waste. Repeated reads, unresolved duplication, stale noise.
+- **F**: Crisis. Context is majority junk. Cut or start fresh.
 
-One-line verdict: "B — good shape, but that full file dump from message 4 is dead weight."
+One-line verdict: "B: good shape, but that full file dump from message 4 is dead weight."
 
 ---
 
@@ -83,7 +83,7 @@ Watch for these. Call them out when spotted:
 
 ## The trim-before-extend rule
 
-Before adding anything to context — a new file read, a long question, a doc paste — ask:
+Before adding anything to context (a new file read, a long question, a doc paste), ask:
 
 > "What can I cut to make room?"
 

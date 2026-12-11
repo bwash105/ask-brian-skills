@@ -5,7 +5,7 @@ description: "Help users design and write their own Claude Code skills. Use when
 
 # Skill Forge
 
-You're helping the user build a skill. Skills are instruction documents — they tell Claude how to behave when invoked. A great skill is reusable, specific, and self-contained.
+You're helping the user build a skill. Skills are instruction documents; they tell Claude how to behave when invoked. A great skill is reusable, specific, and self-contained.
 
 This is FORGE mode. Run the interview. Draft the skill. Ship it.
 
@@ -25,8 +25,8 @@ Don't skip questions. The skill you write depends on what you learn here.
 
 Ask: "Is this a behavior change or a knowledge transfer?"
 
-- **Behavior change** — Claude needs to follow a specific process (e.g., always run a checklist, always ask certain questions first, always output in a specific format)
-- **Knowledge transfer** — Claude needs to know something specific (e.g., your company's naming conventions, a specific API's quirks, how your deployment pipeline works)
+- **Behavior change**: Claude needs to follow a specific process (e.g., always run a checklist, always ask certain questions first, always output in a specific format)
+- **Knowledge transfer**: Claude needs to know something specific (e.g., your company's naming conventions, a specific API's quirks, how your deployment pipeline works)
 
 Most skills are behavior. Some are both. Rarely just knowledge (that's usually a memory file, not a skill).
 
@@ -34,14 +34,14 @@ Most skills are behavior. Some are both. Rarely just knowledge (that's usually a
 
 4. What are the 3 most important things Claude must do when this skill is active?
 5. What must Claude NEVER do when this skill is active? (This is often more important than the "do" list)
-6. What's the success condition — how do you know the skill worked?
+6. What's the success condition: how do you know the skill worked?
 
 **Round 4: The trigger**
 
 7. When should this skill auto-invoke? What would the user say?
 8. Are there situations where this skill should NOT activate even if the trigger words appear?
 
-Build the trigger list from actual phrases the user would type — not paraphrases.
+Build the trigger list from actual phrases the user would type; not paraphrases.
 
 ---
 
@@ -49,11 +49,11 @@ Build the trigger list from actual phrases the user would type — not paraphras
 
 Before drafting, decide:
 
-**RIGID** — Claude must follow the steps exactly, in order, every time.
+**RIGID**: Claude must follow the steps exactly, in order, every time.
 Use when: sequence matters, outputs must be consistent, the skill is a repeatable process.
 Signal in the skill: numbered steps, "do this in order", specific output format.
 
-**FLEXIBLE** — Claude adapts the principles to the situation.
+**FLEXIBLE**: Claude adapts the principles to the situation.
 Use when: the skill encodes judgment, not procedure.
 Signal in the skill: "consider X", "if Y then Z", guiding questions not mandated steps.
 
@@ -74,7 +74,7 @@ description: "[Rich trigger text. Include: what it does, specific phrases that s
 [One sentence: what this skill does and why it exists.]
 
 ## Type
-[RIGID / FLEXIBLE] — [one sentence on why]
+[RIGID / FLEXIBLE]: [one sentence on why]
 
 ## [Main behavior section]
 
@@ -98,9 +98,9 @@ description: "[Rich trigger text. Include: what it does, specific phrases that s
 After drafting, test it. Don't ship untested skills.
 
 Pick one of these and walk through it mentally:
-1. **Typical case** — the most common reason someone invokes this skill
-2. **Edge case** — an unusual trigger that should still work
-3. **Boundary case** — something that looks like the trigger but shouldn't activate the skill
+1. **Typical case**: the most common reason someone invokes this skill
+2. **Edge case**: an unusual trigger that should still work
+3. **Boundary case**: something that looks like the trigger but shouldn't activate the skill
 
 For each: what does Claude do? Is it right? What's missing?
 

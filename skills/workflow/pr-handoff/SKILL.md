@@ -1,6 +1,6 @@
 ---
 name: pr-handoff
-description: "Brian's PR preparation workflow — produces everything a reviewer needs to understand and approve a pull request. Trigger on: 'write my PR description', 'help me write a PR', 'prepare this for review', 'PR handoff', 'I need a PR description', 'write up this change', 'get this ready for review', 'PR write-up', 'summarize this for a reviewer'. Interviews the author, then produces: PR title, summary bullets, context, test plan, reviewer notes, and handoff notes. Output is copy-paste ready."
+description: "PR preparation workflow: produces everything a reviewer needs to understand and approve a pull request. Trigger on: 'write my PR description', 'help me write a PR', 'prepare this for review', 'PR handoff', 'I need a PR description', 'write up this change', 'get this ready for review', 'PR write-up', 'summarize this for a reviewer'. Interviews the author, then produces: PR title, summary bullets, context, test plan, reviewer notes, and handoff notes. Output is copy-paste ready."
 ---
 
 # PR Handoff
@@ -11,7 +11,7 @@ Everything a reviewer needs to understand and approve the PR. One interview, one
 
 ## Interview
 
-Ask these questions before writing anything. Don't skip them — the answers determine the quality of the output.
+Ask these questions before writing anything. Don't skip them: the answers determine the quality of the output.
 
 1. **What is this PR doing?** (answer in one sentence)
 2. **What's the motivation?** (bug fix / new feature / refactor / chore / performance / security)
@@ -30,14 +30,14 @@ Produce the full PR description as a single copy-paste ready block.
 ```
 ## [PR Title]
 
-[Action verb] + [specific change] — not "fix stuff", not "update things"
+[Action verb] + [specific change]: not "fix stuff", not "update things"
 Examples: "Add rate limiting to auth endpoints", "Fix null dereference in user session expiry", "Refactor payment module to use strategy pattern"
 
 ---
 
 ## Summary
 
-- [WHY bullet 1 — motivation, not what the diff shows]
+- [WHY bullet 1: motivation, not what the diff shows]
 - [WHY bullet 2]
 - [WHY bullet 3]
 (3–5 bullets max. The diff shows what changed. The summary explains why.)
@@ -51,27 +51,27 @@ Examples: "Add rate limiting to auth endpoints", "Fix null dereference in user s
 **Approach:** [why this solution, not alternatives]
 
 **Alternatives considered:**
-- [option that was rejected] — [why it was rejected]
+- [option that was rejected]: [why it was rejected]
 
 ---
 
 ## Test Plan
 
-- [ ] [specific step — not "test it works"]
+- [ ] [specific step: not "test it works"]
 - [ ] [specific step with expected result]
 - [ ] [edge case to verify]
 - [ ] [regression: adjacent behavior that should still work]
-- [ ] [automated: run `npm test` / `pytest` / etc. — paste command]
+- [ ] [automated: run `npm test` / `pytest` / etc.; paste command]
 
 ---
 
 ## Reviewer Notes
 
 **Focus here:**
-- [what deserves close attention — the tricky logic, the non-obvious decision]
+- [what deserves close attention: the tricky logic, the non-obvious decision]
 
 **Intentionally out of scope:**
-- [what's missing and why — prevents confusion about gaps]
+- [what's missing and why: prevents confusion about gaps]
 
 **Known tradeoffs:**
 - [what was accepted and why]
@@ -116,7 +116,7 @@ Bullets explain WHY, not WHAT. The diff shows what.
 
 Good:
 - "Rate limiting was missing on auth endpoints, making them vulnerable to credential stuffing"
-- "Null session token caused a 500 error on logout — now returns 401 gracefully"
+- "Null session token caused a 500 error on logout; now returns 401 gracefully"
 
 Bad:
 - "Added rate limiter middleware to auth.ts"
@@ -129,8 +129,8 @@ Bad:
 Each step should be specific enough that someone who didn't write the code can run it.
 
 Good:
-- `Log in, let the session expire, attempt to access /dashboard — should redirect to /login with a 401`
-- `Run npm test -- --testPathPattern=auth` — all tests pass
+- `Log in, let the session expire, attempt to access /dashboard; should redirect to /login with a 401`
+- `Run npm test -- --testPathPattern=auth`: all tests pass
 
 Bad:
 - `Test the auth flow`
@@ -139,13 +139,13 @@ Bad:
 
 ---
 
-## Anti-patterns — never do these
+## Anti-patterns: never do these
 
 - Title that doesn't tell a reviewer what changed
 - Summary that just restates the file changes from the diff
 - No test plan, or a test plan that says "test it manually"
 - No context on why this approach was chosen over alternatives
-- Missing "out of scope" section — reviewers will ask about things you intentionally excluded
+- Missing "out of scope" section: reviewers will ask about things you intentionally excluded
 - Handoff notes left blank when the branch is unfinished
 
 ---

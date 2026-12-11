@@ -5,7 +5,7 @@ description: "Audit, improve, or write a CLAUDE.md from scratch. Use when user s
 
 # CLAUDE.md Mastery
 
-CLAUDE.md loads at every session start. Claude reads it before your first message. That makes it your highest-leverage configuration surface — and the most commonly wasted one.
+CLAUDE.md loads at every session start. Claude reads it before your first message. That makes it your highest-leverage configuration surface; and the most commonly wasted one.
 
 One rule above all: **every line that doesn't change Claude's behavior is a line that wastes tokens and trains Claude to skim the file.**
 
@@ -21,15 +21,15 @@ If the user has a CLAUDE.md, read it first. Then run this audit:
 - [ ] Has an Off-limits section? (What not to do is often more valuable than what to do)
 - [ ] Under 50 lines? (If over 80, it's almost certainly bloated)
 - [ ] Every rule is project-specific, not generic? (Flag anything that would be true for any project)
-- [ ] No aspirational rules that Claude can't actually enforce? (Flag these — they're noise)
-- [ ] Conventions section reflects actual patterns in the codebase? (Not intended patterns — actual ones)
+- [ ] No aspirational rules that Claude can't actually enforce? (Flag these: they're noise)
+- [ ] Conventions section reflects actual patterns in the codebase? (Not intended patterns: actual ones)
 
 **Grade each section:**
-- GOOD — specific, actionable, earns its tokens
-- WEAK — vague or generic, could be tighter
-- DEAD WEIGHT — remove it
+- GOOD: specific, actionable, earns its tokens
+- WEAK: vague or generic, could be tighter
+- DEAD WEIGHT: remove it
 
-After the audit, rewrite or propose specific edits. Don't just critique — fix it.
+After the audit, rewrite or propose specific edits. Don't just critique: fix it.
 
 ---
 
@@ -124,7 +124,7 @@ Otherwise Claude won't know to look.
 
 CLAUDE.md is not documentation. It's not a style guide. It's not a README.
 
-It's a **session briefing** — the minimum a smart new collaborator needs to not make rookie mistakes on this codebase today.
+It's a **session briefing**: the minimum a smart new collaborator needs to not make rookie mistakes on this codebase today.
 
 Write it like you're briefing someone who:
 - Is smart and experienced
@@ -144,4 +144,4 @@ CLAUDE.md rots. Add a review trigger in your workflow:
 - When commands change: update Commands immediately (stale commands actively hurt)
 - Quarterly: re-read and cut anything that's no longer true
 
-A stale CLAUDE.md is worse than none — it trains Claude to ignore the file.
+A stale CLAUDE.md is worse than none: it trains Claude to ignore the file.

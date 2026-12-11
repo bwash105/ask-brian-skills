@@ -1,6 +1,6 @@
-# Brian's Claude Code Skills Hub
+# ask-brian-skills
 
-Skills for getting the most out of Claude Code — built from real project experience, not theory.
+11 Claude Code skills for cutting token waste, onboarding a project to Claude Code, running feature and bug workflows, preparing PRs, and writing new skills. I use them daily in my own projects.
 
 **Install:**
 ```bash
@@ -13,8 +13,8 @@ npx skills@latest add bwash105/ask-brian-skills
 
 - Tokens are money. Every word in context is a cost.
 - Project-specific setup beats generic prompting every time.
-- Skills are force multipliers — build once, benefit forever.
-- The best Claude Code experience is invisible — it just works for your project.
+- A skill written once replaces the same instructions typed into every session.
+- Good setup is invisible: Claude follows the project's rules without being reminded.
 
 ---
 
@@ -35,14 +35,14 @@ npx skills@latest add bwash105/ask-brian-skills
 ### Project Onboarding
 | Skill | What it does |
 |---|---|
-| `project-kickoff` | Brian's full setup workflow: CLAUDE.md, memory, skills, hooks. |
-| `claude-md-mastery` | Write or audit your CLAUDE.md. Opinionated. Battle-tested. |
+| `project-kickoff` | Full project setup: CLAUDE.md, memory, skills, hooks. |
+| `claude-md-mastery` | Write or audit a CLAUDE.md against a fixed checklist of anti-patterns. |
 
 ### Workflow
 | Skill | What it does |
 |---|---|
-| `feature-dev-flow` | Brian's end-to-end workflow for shipping a feature with Claude. |
-| `bug-triage` | Systematic bug diagnosis — from report to root cause. |
+| `feature-dev-flow` | End-to-end workflow for shipping a feature: brief, plan, build, verify. |
+| `bug-triage` | Systematic bug diagnosis: from report to root cause. |
 | `pr-handoff` | PR prep: summary, test plan, reviewer context, handoff notes. |
 
 ### Meta
@@ -58,7 +58,7 @@ npx skills@latest add bwash105/ask-brian-skills
 Once installed, skills auto-invoke when relevant. You can also invoke explicitly:
 
 ```
-/ask-brian          # Start here — routes to the right skill
+/ask-brian          # Start here: routes to the right skill
 /project-kickoff    # Set up a new project
 /context-hygiene    # Clean up your context
 /skill-forge        # Build a new skill
@@ -81,8 +81,8 @@ npx skills@latest add --global bwash105/ask-brian-skills
 
 ---
 
-## Built By
+## Author
 
-Brian Washington — Claude Code practitioner. These skills come from real projects, real pain, and a lot of token bills.
+Brian Washington ([github.com/bwash105](https://github.com/bwash105)). MIT licensed.
 
 Questions, feedback, or skill requests: open an issue.

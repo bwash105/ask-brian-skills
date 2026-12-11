@@ -1,5 +1,12 @@
 {
-  "name": "brianlewashington-skills",
+  "name": "ask-brian-skills",
+  "version": "1.1.0",
+  "description": "Claude Code skills for token efficiency, project onboarding, feature and bug workflows, PR handoff, and writing new skills.",
+  "author": {
+    "name": "Brian Washington",
+    "url": "https://github.com/bwash105"
+  },
+  "license": "MIT",
   "skills": [
     "./skills/router/ask-brian",
     "./skills/token-economy/context-hygiene",

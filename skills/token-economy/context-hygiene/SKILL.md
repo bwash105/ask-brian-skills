@@ -33,11 +33,11 @@ Call it out directly:
 
 Keep it if it's active:
 
-- **Current task state** — what are we building/fixing right now
-- **Recent decisions** — choices made in this session that affect next steps
-- **Active constraints** — things that must stay true (schema shape, API contract, performance target)
-- **Files currently being edited** — relevant excerpts, not full dumps
-- **Errors that aren't resolved** — but just the message, not the full trace
+- **Current task state**: what are we building/fixing right now
+- **Recent decisions**: choices made in this session that affect next steps
+- **Active constraints**: things that must stay true (schema shape, API contract, performance target)
+- **Files currently being edited**: relevant excerpts, not full dumps
+- **Errors that aren't resolved**: but just the message, not the full trace
 
 ---
 
@@ -56,14 +56,14 @@ Cut it:
 
 ## Where to put persistent knowledge instead
 
-**CLAUDE.md** — session-start loader. Put here:
+**CLAUDE.md**: session-start loader. Put here:
 - Project structure overview
 - Key conventions (naming, file layout, patterns)
 - Which files matter for which features
 - Non-obvious constraints ("never touch X", "Y is deprecated use Z")
 - Workflow reminders ("run `pnpm build` before committing")
 
-CLAUDE.md loads at session start for near-zero marginal cost. Use it. If something needs to be known every session, it belongs there — not repeated in context.
+CLAUDE.md loads at session start for near-zero marginal cost. Use it. If something needs to be known every session, it belongs there; not repeated in context.
 
 **Outside context entirely:**
 - Reference docs (look them up when needed, don't pre-load)
@@ -94,9 +94,9 @@ Don't just `/clear` mid-task and lose everything. Snapshot first.
 ## After the audit
 
 Deliver:
-1. **Waste list** — specific items to drop, with rough token estimates if possible
-2. **Keep list** — what's still load-bearing
-3. **CLAUDE.md candidates** — things worth persisting for future sessions
-4. **Recommendation** — compress-and-continue, or keep going with pruning notes
+1. **Waste list**: specific items to drop, with rough token estimates if possible
+2. **Keep list**: what's still load-bearing
+3. **CLAUDE.md candidates**: things worth persisting for future sessions
+4. **Recommendation**: compress-and-continue, or keep going with pruning notes
 
 Be direct. Don't pad. The irony of a verbose context hygiene audit is not lost on Brian.
