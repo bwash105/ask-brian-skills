@@ -49,7 +49,7 @@ npx skills@latest add bwash105/ask-brian-skills
 | Skill | What it does |
 |---|---|
 | `skill-forge` | Build your own skill. Interview-driven. Ships ready to use. |
-| `writing-great-skills` | The craft of writing skills that actually work. |
+| `writing-great-skills` | Reference for writing skill triggers and instructions that Claude follows. |
 
 ---
 
